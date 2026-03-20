@@ -1,16 +1,59 @@
-# React + Vite
+# Stablecoin Academy
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive learning platform that teaches consulting professionals about stablecoins — covering blockchain fundamentals, regulation, risk management, accounting, and strategic use cases.
 
-Currently, two official plugins are available:
+**Live site:** [https://frntn.github.io/stablecoin-academy/](https://frntn.github.io/stablecoin-academy/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What's Inside
 
-## React Compiler
+9 comprehensive modules with structured lessons and interactive flash cards:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| # | Module | Topics |
+|---|--------|--------|
+| 1 | Blockchain & Crypto Fundamentals | Consensus, Smart Contracts, Wallets, L1/L2 Ecosystems |
+| 2 | Types of Stablecoins | Fiat-collateralized, Crypto-collateralized, Algorithmic, Tokenized Deposits |
+| 3 | Mechanical Techniques | Mint/Burn, Reserve Management, Oracles, Smart Contract Architecture |
+| 4 | Regulation & Compliance | MiCA (EU), US Regulatory Landscape, AML/KYC, Travel Rule, CBDC |
+| 5 | Risk & Risk Management | Depeg Scenarios, Counterparty Risk, Smart Contract Security |
+| 6 | Accounting, Audit & Taxes | IFRS/US GAAP, Proof of Reserves, Smart Contract Audits |
+| 7 | Use Cases & Strategy | Cross-border Payments, DeFi, Treasury Management, Trade Finance |
+| 8 | Ecosystem & Key Actors | Circle, Tether, PayPal, Banking Initiatives, Infrastructure |
+| 9 | Differentiated Big 4 Skills | Due Diligence, Business Case Modeling, Target Operating Models |
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Lesson-based learning** — expandable content organized by module
+- **Flash cards** — interactive Q&A cards with flip animations for spaced repetition
+- **Progress tracking** — real-time tracking of lessons read and cards mastered
+- **Module completion badges** — visual indicators when a module is finished
+- **Dark mode** — automatic detection of system theme preference
+- **Fully static** — no backend, runs entirely in the browser
+
+## Tech Stack
+
+- [React](https://react.dev/) 19
+- [Vite](https://vite.dev/) 8
+- CSS custom properties with light/dark theme support
+- Deployed via [GitHub Pages](https://pages.github.com/)
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) to view the app locally.
+
+## Build & Deploy
+
+```bash
+npm run build    # outputs to /dist
+npm run preview  # preview the production build locally
+```
+
+Deployment to GitHub Pages is automated via GitHub Actions on every push to `main`.
+
+## License
+
+MIT
